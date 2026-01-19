@@ -1,0 +1,80 @@
+public import java.util.Scanner;
+
+public class Soal{
+     Scanner ns = new  Scanner(System.in);
+     String[] namaPeminjam = new String[2];
+     String[] judulBuku = new String[2];
+     int[] jHari = new int[2];
+     int rHari;
+
+public void tampilkanMenu(){
+    System.out.println("PILIH MENU");
+    System.out.println("1. Mencatat pemeinjaman buku");
+    System.out.println("2. Menampilkan Seluruh Data");
+    System.out.println("3. Menampilkan Ringkasan Peminjaman");
+    System.out.println("KELUAR DARI PROGRAM");
+}
+
+public int inputPilihan() {
+        try {
+            int pilihan = ns.nextInt();
+            ns.nextLine();
+            return pilihan;
+        } catch (Exception e) {
+            ns.nextLine();
+            return -1;
+        }
+
+public void mencatatPeminjaman(){
+    for(int i = 0; i < 2; i++){
+        System.out.print("Masukkan nama ke- " + (i + 1) + "= ");
+        namaPeminjam[i] = ns.nextLine(); 
+
+        System.out.print("Masukkan judul buku= ");
+        judulBuku[i] = ns.nextLine();
+
+        System.out.print("Masukkan rentang peminjaman= ");
+        jHari[i] = ns.nextInt();
+
+        System.out.println("Pilih kategori");
+        System.out.println("1. Siswa");
+        System.out.println("2. Mahasiswa");
+        System.out.println("3. Umum");
+        System.out.print("Pilihan mu? 1/2/3");
+    }
+
+    int pilih;
+    double biaya;
+    if(pilih==1){
+    (1000);
+    } else(pilih==2){
+    (1500);
+    } else(pilih==3){
+    (2000);
+    } else if(){
+        System.out.printl("Data tidak valid");
+    }
+    break;
+    double totalBiaya = biaya * jHari;
+
+    if (jHari > 7){
+        double diskonP = hitungBiayaP * 0.90;
+    } break;
+
+    if (diskonP < 10000){
+        System.out.println("Hemat");
+    } else (diskonP < 20000){
+        System.out.prinln("Standar");
+    } System.out.println("Premium");
+break;
+
+public void menampilkanSeluruhDataP(){
+   System.out.println(namaPeminjam);
+   System.out.println(jHari);
+   System.out.println(judulBuku);
+   System.out.pritnln(totalBiaya);
+
+    }
+}
+}
+}
